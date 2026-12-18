@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "ians.colorcycle",
+  "name": "Color Cycle",
+  "version": "1.0.0",
+  "author": "ians",
+  "description": "Animated color-cycling pixel art wallpaper (Mark Ferrari scenes from Canvas Cycle)",
+  "kinds": [
+    "service"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
